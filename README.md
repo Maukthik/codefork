@@ -12,9 +12,14 @@
 
 *Nebius x NVIDIA Global AI Hackathon, **Coding and Agentic Engineering** track*
 
-**[▶ Live demo](https://codefork-a3ad22kq5xdu5zq5sj3ase.streamlit.app/)**
+**[▶ Live demo](https://codefork-a3ad22kq5xdu5zq5sj3ase.streamlit.app/)** · [How it works](#how-it-works) · [Results](#results-on-nebius) · [Quickstart](#quickstart)
 
 </div>
+
+<p align="center">
+  <a href="https://codefork-a3ad22kq5xdu5zq5sj3ase.streamlit.app/"><img src="docs/replay.png" alt="A finished run: three branches tried in parallel, all green, with the smallest diff marked as the winner, for about one US cent" width="80%"></a>
+</p>
+<p align="center"><sub>A recorded run on the invoice demo. Three fixes tried in parallel, the smallest passing one wins, for $0.0116. <a href="https://codefork-a3ad22kq5xdu5zq5sj3ase.streamlit.app/">Replay it free</a>. If the app is asleep, press the wake-up button and give it a minute.</sub></p>
 
 ---
 
@@ -84,7 +89,7 @@ Built as a [LangGraph](https://github.com/langchain-ai/langgraph) `StateGraph`. 
 | Streamlit UI: fix or build, watch live, compare branches, approve or reject; hosted demo mode | `graph_app.py` |
 | Hosted demo helpers: demo repos, GitHub import, access code, spend caps, replays | `hosting.py` |
 | Student Lab: describe a program or fix my code, test-by-test results, try-it box | `pages/1_Student_Lab.py`, `student.py` |
-| Offline tests (fake LLM, fake sandbox, headless UI tests, benchmark harness): 114 tests | `test_agent_graph.py`, `test_hosting.py`, `test_bench.py`, `test_student.py` |
+| Offline tests (fake LLM, fake sandbox, headless UI tests, benchmark harness): 116 tests | `test_agent_graph.py`, `test_hosting.py`, `test_bench.py`, `test_student.py` |
 | Demo repos: `invoice` (3 bugs, 2 files), `bookstore` (7 bugs, 5 modules), `library` (green, for build mode) | `examples/` |
 
 ## How NVIDIA Nemotron and Nebius are used
