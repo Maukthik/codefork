@@ -12,7 +12,7 @@
 
 *Nebius x NVIDIA Global AI Hackathon, **Coding and Agentic Engineering** track*
 
-**[▶ Live demo](https://codefork-a3ad22kq5xdu5zq5sj3ase.streamlit.app/) · [Demo video](#)**
+**[▶ Live demo](https://codefork-a3ad22kq5xdu5zq5sj3ase.streamlit.app/)**
 
 </div>
 
